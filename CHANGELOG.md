@@ -17,7 +17,7 @@ its own repository.
 
 - Pinned to `project-flow` v4.0.0
 - Pinned to `site-triage` v1.3.0
-- Pinned to `site-triage` v1.4.0
+- Pinned to `site-triage` v1.4.1
 
 ## [3.1.0] - 2026-11-21
 

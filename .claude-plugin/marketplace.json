@@ -58,10 +58,10 @@
         "source": "git-subdir",
         "url": "https://github.com/voyvodka/site-triage.git",
         "path": "plugins/site-triage",
-        "ref": "v1.4.0",
-        "sha": "6efd646f48d339cdfe8375f15997d66be9d6ff76"
+        "ref": "v1.4.1",
+        "sha": "c953f263f8960f3934abe737199561d4118a072c"
       },
-      "version": "1.4.0",
+      "version": "1.4.1",
       "strict": true
     }
   ],
